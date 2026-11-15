@@ -1,7 +1,15 @@
 #ifndef __SSD1306_FONTS_H__
 #define __SSD1306_FONTS_H__
 
-#include "ssd1306.h"
+#include <stdint.h>
+#include "ssd1306_conf.h"
+
+typedef struct {
+	const uint8_t width;
+	const uint8_t height;
+	const uint16_t *const data;
+    const uint8_t *const char_width;
+} SSD1306_Font_t;
 
 #ifdef SSD1306_INCLUDE_FONT_6x8
 extern const SSD1306_Font_t Font_6x8;

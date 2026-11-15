@@ -1,4 +1,5 @@
 #include "ssd1306_fonts.h"
+#include <stddef.h>
 
 #ifdef SSD1306_INCLUDE_FONT_7x10
 static const uint16_t Font7x10 [] = {

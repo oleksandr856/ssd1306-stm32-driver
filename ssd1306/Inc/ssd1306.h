@@ -4,6 +4,7 @@
 #include <stddef.h>
 
 #include "ssd1306_conf.h"
+#include "ssd1306_fonts.h"
 
 #include "stm32f4xx_hal.h"
 #include "stm32f4xx_hal_gpio.h"
@@ -35,13 +36,6 @@ typedef struct{
 	uint8_t* draw_buffer;
 	uint8_t* dma_buffer;
 } SSD1306_t;
-
-typedef struct {
-	const uint8_t width;
-	const uint8_t height;
-	const uint16_t *const data;
-    const uint8_t *const char_width;
-} SSD1306_Font_t;
 
 typedef struct {
 	uint8_t x;
